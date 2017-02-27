@@ -1,1 +1,2 @@
-Welcome to the meta wiki!
+[Infrastructure](infrastructure)
+[Consumables](consumables)
