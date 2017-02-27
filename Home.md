@@ -1,2 +1,2 @@
-[Infrastructure](infrastructure)
-[Consumables](consumables)
+* [Infrastructure](infrastructure)
+* [Consumables](consumables)
