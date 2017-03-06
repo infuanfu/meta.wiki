@@ -34,8 +34,14 @@
 ## Documentation & Video
 * [Yi 2K Action Cam](https://www.amazon.de/dp/B016MAUHOK/?tag=nrrdde-21), [Protective Case](https://www.amazon.de/dp/B00YM0Z18A/?tag=nrrdde-21), [Charger & Battery](https://www.amazon.de/dp/B014WA8LS6/?tag=nrrdde-21)
 
-# Lab Space
-* Prusa3D i3 MK2 3D Printer
+# 3D Printing
+* [Prusa3D i3 MK2](http://shop.prusa3d.com/en/3d-printers/53-original-prusa-i3-mk2-3d-printer.html)
+* Multi-Material Upgrade Kit (pending)
+* PLA (Black, Blue, Extrafill Noble Blue)
+* PETG (Blue)
+* Flexfill (98A Signal Yellow)
+* HIPS (Black)
+* ABS (Black)
 
 # Other
 * Ladder
