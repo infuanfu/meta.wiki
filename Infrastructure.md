@@ -39,7 +39,7 @@ A non-complete list of things we have at infuanfu.
 * [Prusa3D i3 MK2](http://shop.prusa3d.com/en/3d-printers/53-original-prusa-i3-mk2-3d-printer.html)
 * Multi-Material Upgrade Kit (pending)
 * PLA (Black, Blue, Extrafill Noble Blue)
-* PETG (Blue)
+* PETG (Black, Blue)
 * Flexfill (98A Signal Yellow)
 * HIPS (Black)
 * ABS (Black)
