@@ -8,6 +8,7 @@
 * Off-camera the timelapse is a .mov container (Nikon D810).
 * Mirror-shake is very prominent, so we need to run some stabilization
 * Default stabilization metrics help but aren't well-tuned for static shots, needs some work.
+* transcode isn't set up to directly output h264 on my machine so I have to go via a huge raw file and use ffmpeg
 
 ## Stabilization Workflow (jerky results)
 * ``transcode -J stabilize -i FOO.MOV``
