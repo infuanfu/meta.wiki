@@ -9,6 +9,7 @@
 * Mirror-shake is very prominent, so we need to run some stabilization
 * <del>Default stabilization metrics help but aren't well-tuned for static shots, needs some work.</del>
 * <del>transcode isn't set up to directly output h264 on my machine so I have to go via a huge raw file and use ffmpeg</del>
+* There's still light flicker from clouds passing in front of the sun
 
 ## Stabilization Workflow (jerky results)
 ```
