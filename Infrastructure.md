@@ -1,6 +1,7 @@
-# Workshop
-## Equipment
-### Metalworking
+# Equipment Overview
+A non-complete list of things we have at infuanfu.
+
+## Metalworking
 * HST 200A AC/DC TIG Welder
 * [Makita Angle Grinder (cordless)](https://www.amazon.de/dp/B00T9LELG0/?tag=nrrdde-21)
 * [Dremel Platin Edition 4000-6/128](https://www.amazon.de/dp/B005OQECL8/?tag=nrrdde-21)
@@ -15,7 +16,7 @@
 * [Cutting Oil](https://www.amazon.de/dp/B00Q4P3UB6/?tag=nrrdde-21)
 * [7mm K10 DIN8037 Type N Drill](https://www.amazon.de/dp/B001MTWV9Q/?tag=nrrdde-21)
 
-### Woodworking
+## Woodworking
 * [Makita Impact Driver (cordless) and Drill (cordless)](https://www.amazon.de/Makita-Akku-Set-DHP453-DTD146-DLX2020Y/dp/B00NY9ATOQ/ref=sr_1_1?s=diy&ie=UTF8&qid=1488797412&sr=1-1)
 * [Makita Track Saw w/ Track](https://www.amazon.de/dp/B00IB4TFI0/?tag=nrrdde-21)
 * [Makita RT0700CX3 Router/Trimmer](https://www.amazon.de/dp/B00BTOD2YC/?tag=nrrdde-21) (compatible w/ Shapoko 2)
@@ -34,7 +35,7 @@
 ## Documentation & Video
 * [Yi 2K Action Cam](https://www.amazon.de/dp/B016MAUHOK/?tag=nrrdde-21), [Protective Case](https://www.amazon.de/dp/B00YM0Z18A/?tag=nrrdde-21), [Charger & Battery](https://www.amazon.de/dp/B014WA8LS6/?tag=nrrdde-21)
 
-# 3D Printing
+## 3D Printing
 * [Prusa3D i3 MK2](http://shop.prusa3d.com/en/3d-printers/53-original-prusa-i3-mk2-3d-printer.html)
 * Multi-Material Upgrade Kit (pending)
 * PLA (Black, Blue, Extrafill Noble Blue)
@@ -43,8 +44,9 @@
 * HIPS (Black)
 * ABS (Black)
 
-# Other
+## Other
 * Ladder
+* Rolling Step (2x)
 * [Samowar](https://www.amazon.de/dp/B00T4N7AZM/?tag=nrrdde-21)
 * [Cyano-acrylate Activator Spray](https://www.amazon.de/dp/B00832FPS4/?tag=nrrdde-21)
 * [Infrared Thermometer -50/+900 C](https://www.amazon.de/dp/B01E5L9S48/?tag=nrrdde-21)
