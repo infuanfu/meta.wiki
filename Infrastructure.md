@@ -5,7 +5,7 @@
 * [Makita Angle Grinder (cordless)](https://www.amazon.de/dp/B00T9LELG0/?tag=nrrdde-21)
 * [Dremel Platin Edition 4000-6/128](https://www.amazon.de/dp/B005OQECL8/?tag=nrrdde-21)
 * [Bench Vise](https://www.amazon.de/dp/B001O51JCS/?tag=nrrdde-21)
-* (Pop Riveter)[https://www.amazon.de/dp/B0073RU2NS/?tag=nrrdde-21], [Rivets](https://www.amazon.de/dp/B01LTD2T46/?tag=nrrdde-21)
+* [Pop Riveter](https://www.amazon.de/dp/B0073RU2NS/?tag=nrrdde-21), [Rivets](https://www.amazon.de/dp/B01LTD2T46/?tag=nrrdde-21)
 * Various Grip Vise Clamps [1](https://www.amazon.de/dp/B000LFXAWE/?tag=nrrdde-21), [2](https://www.amazon.de/dp/B000LFXB50/?tag=nrrdde-21), [3](https://www.amazon.de/dp/B001ILH13Y/?tag=nrrdde-21), [4](https://www.amazon.de/dp/B001ILDAM0/?tag=nrrdde-21)
 * [Compass](https://www.amazon.de/dp/B000LFVRHO/?tag=nrrdde-21)
 * [Markal 96101 Silver-Streak Welders Pencil](https://www.amazon.de/dp/B01HTHDU9Y/?tag=nrrdde-21)
