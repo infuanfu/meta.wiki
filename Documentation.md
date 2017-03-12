@@ -6,5 +6,5 @@
 
 # Meta
 * [Video editing](Documentation.VideoEditing)
-* [Background music for videos](Documentation/FreeMusicForVideos)
+* [Background music for videos](Documentation.FreeMusicForVideos)
 
