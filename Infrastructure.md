@@ -27,7 +27,7 @@ A non-complete list of things we have at infuanfu.
 * [Chisel Sharpening Aide](https://www.amazon.de/dp/B00149DIDM/?tag=nrrdde-21)
 * [Self-centering Drills](https://www.amazon.de/dp/B003XII8ZU/?tag=nrrdde-21)
 * [Tape Measure](https://www.amazon.de/dp/B000XJ02LU/?tag=nrrdde-21)
-* Various Clamps
+* Various Clamps: [0](https://www.amazon.de/dp/B000P39L5C/?tag=nrrdde-21), [1](https://www.amazon.de/dp/B000P3DV08/?tag=nrrdde-21), [2](https://www.amazon.de/dp/B000P37HQW/?tag=nrrdde-21)
 * [Makita Orbital Sander](https://www.amazon.de/dp/B00N3WXQ9O/?tag=nrrdde-21)
 
 ## Safety & Protection
