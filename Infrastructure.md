@@ -28,9 +28,11 @@ A non-complete list of things we have at infuanfu.
 * [Self-centering Drills](https://www.amazon.de/dp/B003XII8ZU/?tag=nrrdde-21)
 * [Tape Measure](https://www.amazon.de/dp/B000XJ02LU/?tag=nrrdde-21)
 * Various Clamps
+* [Makita Orbital Sander](https://www.amazon.de/dp/B00N3WXQ9O/?tag=nrrdde-21)
 
 ## Safety & Protection
 * [3M Aura 9322+ Face Mask](https://www.amazon.de/dp/B006CO4H20/?tag=nrrdde-21)
+* [Ear Muffs](https://www.amazon.de/dp/B004RANCEA/?tag=nrrdde-21)
 
 ## Documentation & Video
 * [Yi 2K Action Cam](https://www.amazon.de/dp/B016MAUHOK/?tag=nrrdde-21), [Protective Case](https://www.amazon.de/dp/B00YM0Z18A/?tag=nrrdde-21), [Charger & Battery](https://www.amazon.de/dp/B014WA8LS6/?tag=nrrdde-21)
