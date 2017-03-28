@@ -18,3 +18,7 @@
 * 120 mm Vacuum Hose (for flex connections)
 * 120 mm Air Gates (for cutting of sections of the system)
 * Aluminium Sheets (for building the cyclone)
+
+## Useful Tools
+* [Laser Techometer](https://www.amazon.de/dp/B00E0CO1W2/?tag=nrrdde-21) 19€, Amazon
+* [Anemometer](https://www.amazon.de/dp/B00FO3XKPK/?tag=nrrdde-21) 19€, Amazon
