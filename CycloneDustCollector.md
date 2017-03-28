@@ -37,5 +37,5 @@
     * _30 mm OD, DirtDevil Vacuum Cleaner_
 
 ## Useful Tools
-* [Laser Techometer](https://www.amazon.de/dp/B00E0CO1W2/?tag=nrrdde-21) 19€, Amazon
+* [Laser Tachometer](https://www.amazon.de/dp/B00E0CO1W2/?tag=nrrdde-21) 19€, Amazon
 * [Anemometer](https://www.amazon.de/dp/B00FO3XKPK/?tag=nrrdde-21) 19€, Amazon
