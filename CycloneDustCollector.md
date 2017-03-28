@@ -26,7 +26,9 @@
     * 35/40 mm ID/OD, Track Saw
     * 32/36 mm ID/OD, Router
 * Connectors
-    * DN 110, HT Drain pipe for collection main trunk and clean air distribution
+    * DN 110, HT drain pipe for collection main trunk and clean air distribution
+    * DN 40, 50, 75, 90 for sub-trunks
+    * 120, 100, 80 mm for air gates
 * Processors / Sinks
     * _50/54 mm ID/OD, eBay Cyclone_
     * 163 mm, Blower Intake
