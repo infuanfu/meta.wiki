@@ -1,0 +1,20 @@
+# Cyclone Dust Collector
+## Resources
+* [Bill Penz: Plan & Plan Generator](http://billpentz.com/woodworking/cyclone/cyclone_plan.cfm)
+* [Bill Penz: Building a Cyclone](http://billpentz.com/woodworking/cyclone/build_cyclone.cfm)
+* [Clean Shop Air: Sizing Cyclone Systems](http://cleanshopair.com/SystemSize.html)
+
+## Prototype System
+* [Cyclone](http://www.ebay.de/itm/262662269011) 20€, eBay
+* Plastic Bucket
+* Household Vacuum Cleaner
+
+## Actual System
+* [Radial Blower 1800 m³/h](http://www.ebay.de/itm/201673769152) 140€, eBay
+* [Speed Controller 5A](http://www.ebay.de/itm/201495856641) 45€, eBay
+* [Active Carbon Filter](https://www.growland.net/Aktivkohlefilter-800-cbm-h-r160mm) 2x 90€, Growland
+* [HEPA Filters](http://www.ebay.de/itm/111309896110) 2x 23€, eBay
+* DN 110 HT Drainpipe (for main trunk lines)
+* 120 mm Vacuum Hose (for flex connections)
+* 120 mm Air Gates (for cutting of sections of the system)
+* Aluminium Sheets (for building the cyclone)
