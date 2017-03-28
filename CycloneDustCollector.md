@@ -20,15 +20,19 @@
 * Aluminium Sheets (for building the cyclone)
 
 ## Connectors
-* 20 mm OD, Palm Sander
-* 40 mm OD, Table Saw
-* 50/54 mm ID/OD, eBay Cyclone
-* 30 mm OD, DirtDevil Vacuum Cleaner
-* 35/40 mm ID/OD, Track Saw
-* 32/36 mm ID/OD, Router
-* 160 mm, Active Carbon Filter
-* 163 mm, Blower Intake
-* 115x102 mm ID, Blower Exhaust
+* Sources
+    * 20 mm OD, Palm Sander
+    * 40 mm OD, Table Saw
+    * 35/40 mm ID/OD, Track Saw
+    * 32/36 mm ID/OD, Router
+* Connectors
+    * DN 110, HT Drain pipe for collection main trunk and clean air distribution
+* Processors / Sinks
+    * _50/54 mm ID/OD, eBay Cyclone_
+    * 163 mm, Blower Intake
+    * 115x102 mm ID, Blower Exhaust
+    * 160 mm, Active Carbon Filter
+    * _30 mm OD, DirtDevil Vacuum Cleaner_
 
 ## Useful Tools
 * [Laser Techometer](https://www.amazon.de/dp/B00E0CO1W2/?tag=nrrdde-21) 19€, Amazon
