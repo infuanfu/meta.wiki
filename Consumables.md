@@ -1,3 +1,8 @@
+# Crafting
+## Vinylcutter
+https://www.groener.de/folie-transferfolie/Plotterfolie-Klebefolie
+https://www.schulzeshop.com/main.php?desc=Folien&action=setcat&cat=5&spalten=0
+
 # Workshop
 ## Wood
 * OSB 2000x600x12
