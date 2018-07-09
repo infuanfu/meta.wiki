@@ -1,7 +1,8 @@
 = Versuch macht kluch
-
 :toc:
-:toc-placement: preamble
+:toc-placement!:
+
+toc::[]
 
 = erste Überschrift
 
