@@ -1,5 +1,5 @@
 * [Infrastructure](infrastructure)
 * [Consumables](consumables)
-* [Lessons%20Learned](lessons learned)
+* [Lessons Learned](lessons%20learned)
 * [Documentation](documentation)
-* [Project%20Pool](project pool)
+* [Project Pool](project%20pool)
