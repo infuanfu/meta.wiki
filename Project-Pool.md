@@ -28,7 +28,24 @@ Things to work on:
 Put a perfectly flat mirror finish on metal.
 Lapping compound and optical flat are present, we also have a small sodium lamp for use in conjunction with the latter.
 
+## Timelapse Camera
+We've got multiple webcams and board-level HD cameras as well as RPis and battery packs.
+It needs some love for putting it together and a bit of software fiddling.
+A proof of concept using logitech C270 cameras, RPi, and a central motion server to collect streams is already working.
+
+- Bringup of board-level HD cameras
+- Marry camera, RPi, Wifi dongle, dual-18650 battery packs
+- Automatic transcoding pipeline (currently semi-manual batch process with a shellscript)
+- Automatic upload to off-site server
+- Setup peertube service for publishing
+
 # Recurring
 ## Welding
+Learn how to weld!
+
 We've got a TIG/MMA welding machine and equipment.
 Various metals are on hand.
+
+
+## Lathe 101
+Learn how to operate the metal lathe!
