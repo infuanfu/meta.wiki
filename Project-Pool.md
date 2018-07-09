@@ -68,13 +68,13 @@ Learn to safely use power tools. For example how to change tool parts (bits, bla
 * Impact Drill
 * Drill Press
 * Angle Grinder
-* Bench Grinder
+* Bench Grinder (Schleifbock)
 * Pneumatic Nailer
 * Table Saw
 * Chop Saw
 * Band Saw
 * Multitool
-* Random Orbit Sander
+* Random Orbit Sander (Exzenterschleifer)
 * Pneumatic Shears
 * Spraypaint Gun
 * Pressured Air
@@ -86,13 +86,13 @@ How to mix/use; When to use
 
 * Epoxy resin
 * Grease and greasing
-* Brünierung
+* Blueing or browning (Brünierung)
 * Isoprop
 * Aceton
-* Thinner
+* Thinner (Nitro-Verdünnung)
 
 ### Wood finishing
 
-* Primer
+* Primer (Grundierung)
 * Lacquer
 * Oils
