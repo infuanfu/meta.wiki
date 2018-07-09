@@ -39,6 +39,16 @@ A proof of concept using logitech C270 cameras, RPi, and a central motion server
 - Automatic upload to off-site server
 - Setup peertube service for publishing
 
+## Eliminate (Wood) Dust
+This has severe health implications.
+
+- We need dust extraction for: miter saw (there is a hose connector but no dust chute), band saw, bench grinder, drill press. (The plunge saw already has a hose connector.)
+- Measure air quality, so we can tell if we need more/better filters.
+- Fume extractor for soldering station
+
+Perhaps we could buy a big cyclone and find an affordable motor on ebay.
+
+
 # Recurring
 ## Welding
 Learn how to weld!
@@ -49,3 +59,40 @@ Various metals are on hand.
 
 ## Lathe 101
 Learn how to operate the metal lathe!
+
+## Power Tools
+
+Learn to safely use power tools. For example how to change tool parts (bits, blades, discs); where to position hands when operating; what protective gear to wear.
+
+* Power Drill
+* Impact Drill
+* Drill Press
+* Angle Grinder
+* Bench Grinder
+* Pneumatic Nailer
+* Table Saw
+* Chop Saw
+* Band Saw
+* Multitool
+* Random Orbit Sander
+* Pneumatic Shears
+* Spraypaint Gun
+* Pressured Air
+* Hand Router
+* Table Router
+
+## Chemicals
+How to mix/use; When to use
+
+* Epoxy resin
+* Grease and greasing
+* Brünierung
+* Isoprop
+* Aceton
+* Thinner
+
+### Wood finishing
+
+* Primer
+* Lacquer
+* Oils
