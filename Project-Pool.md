@@ -2,8 +2,7 @@
 This page is a collection of projects that we've got planned and not yet gotten around to tackling or that are recurring events.
 
 # Projects Ideas
-## Leatherworking
-### NFC Shielding Passport Sleeve
+## Leatherworking: NFC Shielding Passport Sleeve
 
 ## Anodizing
 We want to anodize aluminum.
