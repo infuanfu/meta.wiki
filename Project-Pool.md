@@ -50,6 +50,9 @@ This has severe health implications.
 
 Perhaps we could buy a big cyclone and find an affordable motor on ebay.
 
+## Microelectronics
+
+Help bronsen understand circuit layouts. 
 
 # Recurring
 ## Welding
