@@ -4,9 +4,11 @@
 
 | Wer | Was |
 |-----|------|
-|hadez|3x Gaskocher 2.2kW + Kartuschen |
-|hadez|6 Personen Campingtisch|
-|hadez|2.5x Sous Vide Controller|
+|kombinat|3x Gaskocher 2.2kW + Kartuschen |
+|kombinat|6 Personen Campingtisch|
+|kombinat|2.5x Sous Vide Controller|
+|kombinat|div. kochutensilien|
+|kombinat|Gashockerkocher 10kW (für Geraffel)|
 |CK|Campingtisch|
 
 ## Wunsch- und Ideenliste
