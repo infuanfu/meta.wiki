@@ -13,6 +13,9 @@
 |r0zzy|Kühlbox 12/230V|
 
 ### Connectivity
+
+| Wer | Was |
+|-----|------|
 |kombinat|90m CAT7A auf Trommel|
 |kombinat|8 Port GBit Switch|
 |r0zzy|8 Port GBit Switch|
