@@ -6,13 +6,14 @@
 |-----|------|
 |kombinat|3x Gaskocher 2.2kW + Kartuschen |
 |kombinat|6 Personen Campingtisch|
+|CK|Campingtisch|
 |kombinat|2.5x Sous Vide Controller|
 |kombinat|div. kochutensilien|
 |kombinat|Gashockerkocher 10kW (für Geraffel)|
 |kombinat|90m CAT7A auf Trommel|
 |kombinat|8 Port GBit Switch|
+|r0zzy|8 Port GBit Switch|
 |kombinat|Luftpumpe manuell|
-|CK|Campingtisch|
 |CK|Luftpumpe elektrisch|
 |CK|Luftpumpe manuell|
 |r0zzy|Kühlbox 12/230V|
