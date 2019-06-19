@@ -36,4 +36,5 @@
 - 12/230V Kühlbox
 - 12V Solarzelle in ausreichend-watt + Battarie
 - 12V nach USB Power
+- Bollerwagen
 - 12V nach 230V Wechselrichter
