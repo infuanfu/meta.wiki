@@ -30,6 +30,7 @@
 |kombinat|Luftpumpe manuell|
 |CK|Luftpumpe elektrisch|
 |CK|Luftpumpe manuell|
+|Skyr|Bollerwagen|
 
 
 ## Wunsch- und Ideenliste
