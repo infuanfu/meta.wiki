@@ -1,5 +1,10 @@
 # Stepcraft D600 Documentation
 # Techniques
+## Milling
+![milling a wooden cookie stamp](stepcraft_milling.jpg)
+
+- For 2.5D milling use Inkscape + jscut.org (s. below)
+
 ## Pen Plotting
 ![pen plotter setup for stepcraft cnc](stepcraft_pen_plotting.jpg)
 
