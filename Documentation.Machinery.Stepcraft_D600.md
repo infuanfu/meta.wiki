@@ -45,7 +45,7 @@ Neat trick to get black infill for your engraving:
 ![Milling holes into silicon wavers](stepcraft_waver_milling.jpg)
 
 - Use a (Dremel) diamond engraving bit
-- Mill holes by running around their circumference with _very small_ step-down
+- Mill holes by running around their circumference with _very small_ step-down (0.01 mm). They key here is to go slow.
 - Mill dry without coolant. If things get warm, use pressured air-cooling (attention: use breathing protection, clean up the glass/metal dust well before it abrades moving parts of the machine)
 
 
