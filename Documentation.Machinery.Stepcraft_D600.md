@@ -34,7 +34,7 @@ To fix the Gcode it produces use [fixgcode_inkcut.sh](https://github.com/infuanf
     - Convert generated ```.gcode``` file using ```fixgcode_inkcut.sh```
     - Upload to ```infuanfu@tesla:stepcraft/```
 - Configure CNC
-    - Use green cutting mat fixed to bed using the cross-bars
+    - Use green cutting mat fixed to bed using the cross-bars (screws tightened lightly by hand)
     - [Adjust the drag-knife](https://www.youtube.com/watch?v=wGN2m_89P5I)
     - Touch off the drag-knife to z-zero at cutting mat hight (make sure to not touch the knife tip, only the white teflon bit)
     - Party on!
