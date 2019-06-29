@@ -59,6 +59,11 @@ We're using UCCNC on a Windows machine to control the machine.
 [JSCut](https://jscut.org) is a neat, online Gcode generator that works quite well for simple milling and engraving tasks.
 It produces a Gcode comment format that UCCNC doesn't like, so use [fixgcode.sh](https://github.com/infuanfu/gcode_massage/blob/master/fixgcode.sh) to make things work.
 
+## Gcodetools (Inkscape plugin)
+Compilcated to use but for some operations does the job good enough.
+Your mileage my vary.
+If you can avoid using it, avoid it.
+
 ## Inkcut (Inkscape plugin)
 Stay away, it's broken :(
 
