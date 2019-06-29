@@ -27,6 +27,7 @@ To fix the Gcode it produces use [fixgcode_inkcut.sh](https://github.com/infuanf
     - Connection > Type: Save to file
     - Protocol > Language: G-Code
     - Filters > Blade offset: 0.25 mm / 45 degrees
+    - Filters > Overcut: 0.5 mm
 - Generate Gcode
     - Load SVG (everything converted to paths, no fonts etc)
     - Place drawing in lower-left corner (this will be x/y zero)
