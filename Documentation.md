@@ -10,7 +10,7 @@
 * [Cyclone Dust Collector](CycloneDustCollector)
 
 ## Machinery
-* [Stepcraft CNC](Documentation.Machinery.Stepcraft_D600
+* [Stepcraft CNC](Documentation.Machinery.Stepcraft_D600)
 
 # Meta
 * [Video editing](Documentation.VideoEditing)
