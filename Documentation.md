@@ -9,6 +9,9 @@
 ## Plans
 * [Cyclone Dust Collector](CycloneDustCollector)
 
+## Machinery
+* [Stepcraft CNC](Documentation.Machinery.Stepcraft_D600
+
 # Meta
 * [Video editing](Documentation.VideoEditing)
 * [Background music for videos](Documentation.FreeMusicForVideos)
