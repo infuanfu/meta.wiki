@@ -1,6 +1,8 @@
 # Stepcraft D600 Documentation
 # Techniques
-## Cutting holes into wafers
+## Cutting holes into silicon wafers
+![Milling holes into silicon wavers](stepcraft_waver_milling.jpg)
+
 - Use a (Dremel) diamond engraving bit
 - Mill holes by running around their circumference with _very small_ step-down
 - Mill dry without coolant. If things get warm, use pressured air-cooling (attention: use breathing protection, clean up the glass/metal dust well before it abrades moving parts of the machine)
