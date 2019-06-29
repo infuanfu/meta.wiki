@@ -4,6 +4,7 @@
 ![milling a wooden cookie stamp](stepcraft_milling.jpg)
 
 - For 2.5D milling use Inkscape + jscut.org (s. below)
+- If you need slanted edges / draft (as with the cookie stamp above) use an engraving bit or a steep v-bit and just run a suitably sized or ofsett milling path after having milled out the bulk of the material.
 
 ## Pen Plotting
 ![pen plotter setup for stepcraft cnc](stepcraft_pen_plotting.jpg)
