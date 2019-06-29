@@ -1,7 +1,14 @@
 # Stepcraft D600 Documentation
 # Techniques
 ## Cutting holes into wafers
-to-be-documented
+- Use a (Dremel) diamond engraving bit
+- Mill holes by running around their circumference with _very small_ step-down
+- Mill dry without coolant. If things get warm, use pressured air-cooling (attention: use breathing protection, clean up the glass/metal dust well before it abrades moving parts of the machine)
+
+## Vinyl Cutting (Stickers & T-Shirts)
+![vinyl cutter setup for Stepcraft](stepcraft_vinyl_cut.jpg)
+
+- Use Inkcut (standalone), follow steps outlined below.
 
 # Software
 For some reason all software is shit. Here's some info to reduce frustration.
@@ -27,6 +34,7 @@ To fix the Gcode it produces use [fixgcode_inkcut.sh](https://github.com/infuanf
     - Connection > Type: Save to file
     - Protocol > Language: G-Code
     - Filters > Blade offset: 0.25 mm / 45 degrees
+    - Filters > Overcut: 0.5 mm
 - Generate Gcode
     - Load SVG (everything converted to paths, no fonts etc)
     - Place drawing in lower-left corner (this will be x/y zero)
@@ -34,9 +42,11 @@ To fix the Gcode it produces use [fixgcode_inkcut.sh](https://github.com/infuanf
     - Convert generated ```.gcode``` file using ```fixgcode_inkcut.sh```
     - Upload to ```infuanfu@tesla:stepcraft/```
 - Configure CNC
-    - Use green cutting mat fixed to bed using the cross-bars
+    - Use green cutting mat fixed to bed using the cross-bars (screws tightened lightly by hand)
     - [Adjust the drag-knife](https://www.youtube.com/watch?v=wGN2m_89P5I)
     - Touch off the drag-knife to z-zero at cutting mat hight (make sure to not touch the knife tip, only the white teflon bit)
+    - Cutting: 1000 mm/min
+    - Rapids: 2000 mmm/min
     - Party on!
 
 ## F-Engrave
