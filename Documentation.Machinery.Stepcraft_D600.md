@@ -1,7 +1,7 @@
 # Stepcraft D600 Documentation
 # Techniques
 ## Pen Plotting
-![pen plotter setup for stepcraft cnc](stepcraft_penplotter.jpg)
+![pen plotter setup for stepcraft cnc](stepcraft_pen_plotting.jpg)
 
 Plotting with a pen is the easiest operation by far.
 You can use several tools:
