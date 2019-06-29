@@ -39,6 +39,8 @@ To fix the Gcode it produces use [fixgcode_inkcut.sh](https://github.com/infuanf
     - Touch off the drag-knife to z-zero at cutting mat hight (make sure to not touch the knife tip, only the white teflon bit)
     - Party on!
 
+![vinyl cutter setup for Stepcraft](stepcraft_vinyl_cut.jpg)
+
 ## F-Engrave
 [F-Engrave](http://www.scorchworks.com/Fengrave/fengrave.html) is the Linux answer to V-Carve if the answer would be nuclear.
 It's clearly a tool made by an engineer for engineers that know what they're doing.
