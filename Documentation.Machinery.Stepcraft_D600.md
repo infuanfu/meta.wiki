@@ -1,5 +1,41 @@
 # Stepcraft D600 Documentation
 # Techniques
+## Pen Plotting
+![pen plotter setup for stepcraft cnc](stepcraft_penplotter.jpg)
+
+Plotting with a pen is the easiest operation by far.
+You can use several tools:
+
+- Inkscape + gcodetools extension
+    - It's a bit clunkly to use
+    - Weapon of choice: gcodetools -> path to g-code
+- Inkscape + Inkcut (standalone)
+    - Disable overcut & knife offset
+
+## Engraving
+![engraved wooden Amazon gift card](stepcraft_engraving.jpg)
+
+There's two major styles of engraving:
+
+- _Regular engraving_ where every line is the same width. This is effectively hardcore pen-plotting.
+    - You can effectively follow the steps for pen plotting
+    - Additionally use the milling spindle and manually set a suitable speed for it
+- V-bit engraving where you can have different width engraving, nice for artistic text engravings or inlay work.
+    - This also requires the milling spindle
+    - Generate your g-code using F-Engrave (s. below)
+
+Neat trick to get black infill for your engraving:
+- Engrave
+- Pack engraving with graphite (dark gray to black) or charcoal powder (black)
+- Drip cyano-acrylate glue over the packed engraving and let dry
+- Sand down to remove excess glue and packing material
+
+## Vinyl Cutting (Stickers & T-Shirts)
+![vinyl cutter setup for Stepcraft](stepcraft_vinyl_cut.jpg)
+
+- Create design in Inkscape
+- Use Inkcut (standalone), follow steps outlined below.
+
 ## Cutting holes into silicon wafers
 ![Milling holes into silicon wavers](stepcraft_waver_milling.jpg)
 
@@ -7,10 +43,6 @@
 - Mill holes by running around their circumference with _very small_ step-down
 - Mill dry without coolant. If things get warm, use pressured air-cooling (attention: use breathing protection, clean up the glass/metal dust well before it abrades moving parts of the machine)
 
-## Vinyl Cutting (Stickers & T-Shirts)
-![vinyl cutter setup for Stepcraft](stepcraft_vinyl_cut.jpg)
-
-- Use Inkcut (standalone), follow steps outlined below.
 
 # Software
 For some reason all software is shit. Here's some info to reduce frustration.
