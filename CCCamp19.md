@@ -11,6 +11,7 @@
 |kombinat|div. kochutensilien|
 |kombinat|Gashockerkocher 10kW (für Geraffel)|
 |r0zzy|Kühlbox 12/230V|
+|kombinat| Kühlbox 12V|
 
 ### Connectivity
 
@@ -34,8 +35,8 @@
 
 
 ## Wunsch- und Ideenliste
-- 12/230V Kühlbox
-- 12V Solarzelle in ausreichend-watt + Battarie
+- <del>12/230V Kühlbox</del>
+- <del>12V Solarzelle in ausreichend-watt</del> + Batterie
 - 12V nach USB Power
 - <del>Bollerwagen</del>
 - 12V nach 230V Wechselrichter
