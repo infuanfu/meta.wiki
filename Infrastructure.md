@@ -4,6 +4,7 @@ A non-complete list of things we have at infuanfu.
 ## Metalworking
 * HST 200A AC/DC TIG Welder
 * [Makita Angle Grinder (cordless)](https://www.amazon.de/dp/B00T9LELG0/?tag=nrrdde-21)
+* [Makita Angle Grinder](https://www.amazon.de/dp/B019WNEKMY?tag=nrrdde-21)
 * [Dremel Platin Edition 4000-6/128](https://www.amazon.de/dp/B005OQECL8/?tag=nrrdde-21)
 * [Bench Vise](https://www.amazon.de/dp/B001O51JCS/?tag=nrrdde-21)
 * [Pop Riveter](https://www.amazon.de/dp/B0073RU2NS/?tag=nrrdde-21), [Rivets](https://www.amazon.de/dp/B01LTD2T46/?tag=nrrdde-21)
