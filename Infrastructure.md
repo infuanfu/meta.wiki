@@ -59,3 +59,6 @@ A non-complete list of things we have at infuanfu.
   * 1T 6m chain hoist
 * Dry Age Cabinat Project
   * [PID Controller](https://www.amazon.de/dp/B00HVA23CK/?tag=nrrdde-21)
+* small electric grill
+* heated transfer press
+* lots of resin
