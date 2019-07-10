@@ -41,11 +41,13 @@ z.b. für die Projekte
 |---|---|
 |kombinat|Lötkolben, -zinn, -foo|
 
-# Projekte
+## Projekte
 
-:notes: "Ein bisschen Hack muss sein" :notes: 
+Wir wollen auch was basteln, denn: :notes: Ein bisschen Hack muss sein :notes: 
 
-## mitlaufende Unterbodenbeleuchtung für den Bollerwagen
+Projekte sind:
+
+* mitlaufende Unterbodenbeleuchtung für den Bollerwagen
 
 
 ## Wunsch- und Ideenliste
