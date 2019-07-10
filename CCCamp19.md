@@ -27,12 +27,12 @@
 |-----|------|
 |kombinat|6 Personen Campingtisch|
 |CK|Campingtisch|
-|Skyr|evtl Utility Zelt|
+|Skyr|Utility Zelt [SG18](https://www.lanco.eu/de/zelte/zeltsysteme/zelte-mit-aluminiumgeruest/sanitaets-und-aufenthaltszelte/sg-18/)|
 |kombinat|Luftpumpe manuell|
 |CK|Luftpumpe elektrisch|
 |CK|Luftpumpe manuell|
 |Skyr|Bollerwagen|
-
+|Skyr|4x RGB-LED-Strahler "20 W"|
 
 ## Wunsch- und Ideenliste
 - <del>12/230V Kühlbox</del>
