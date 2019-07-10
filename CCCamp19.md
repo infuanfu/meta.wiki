@@ -33,6 +33,8 @@
 |CK|Luftpumpe manuell|
 |Skyr|Bollerwagen|
 |Skyr|4x RGB-LED-Strahler "20 W"|
+|kombinat| 4 Tische|
+|kombinat| 4 Stühle|
 
 ### Werkzeug 
 z.b. für die Projekte
@@ -40,15 +42,6 @@ z.b. für die Projekte
 | wer | was |
 |---|---|
 |kombinat|Lötkolben, -zinn, -foo|
-
-## Projekte
-
-Wir wollen auch was basteln, denn: :notes: Ein bisschen Hack muss sein :notes: 
-
-Projekte sind:
-
-* mitlaufende Unterbodenbeleuchtung für den Bollerwagen
-
 
 ## Wunsch- und Ideenliste
 - <del>12/230V Kühlbox</del>
