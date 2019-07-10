@@ -34,6 +34,20 @@
 |Skyr|Bollerwagen|
 |Skyr|4x RGB-LED-Strahler "20 W"|
 
+### Werkzeug 
+z.b. für die Projekte
+
+| wer | was |
+|---|---|
+|kombinat|Lötkolben, -zinn, -foo|
+
+# Projekte
+
+:notes: "Ein bisschen Hack muss sein" :notes: 
+
+## mitlaufende Unterbodenbeleuchtung für den Bollerwagen
+
+
 ## Wunsch- und Ideenliste
 - <del>12/230V Kühlbox</del>
 - <del>12V Solarzelle in ausreichend-watt</del> + Batterie
