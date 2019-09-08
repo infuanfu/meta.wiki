@@ -36,6 +36,53 @@ Neat trick to get black infill for your engraving:
 - Drip cyano-acrylate glue over the packed engraving and let dry
 - Sand down to remove excess glue and packing material
 
+## Engraving w/ F-Engrave
+- Download [latest version of F-Engrave](http://www.scorchworks.com/Fengrave/fengrave.html)
+- Export DXF from Inkscape
+- Open DXF in F-Engrave
+- Main Window
+    - Set 'Image Height'
+    - Set 'Origin' ('Bot-Left' when in doubt)
+    - Set 'V-Carve'
+    - Click 'Recalculate'
+- Settings -> V-Carve Settings
+    - Set 'V-Bit Angle'
+    - Set 'V-Bit Diameter' (3.175 mm usually)
+    - Set 'Cut Depth Limit' (needs to be a negative number!)
+    - Multipass Cutting
+        - Set 'V-Carve Finish Pass Stock' (0.2 mm seems okay for brass)
+        - Set 'V-Carbe Max Depth per Pass' (-0.5 mm worked ok for brass, can be more aggressive for wood)
+    - Cleanup Operations
+        - Set 'Cleanup Cut Diameter' (your endmill diameter probably 3.175 mm)
+        - Set 'Cleanup Cut Step Over' (30-50% should be fine)
+        - Set 'Cleanup Cut Directions' (P & X are ok)
+        - Set 'V-Bit Cleanup Step' (0.8 mm is a better bet than the default 1.27 if you're using engraving bits)
+        - Set 'V-Bit Cut Directions' (P & Y are ok)
+    - Click 'Calculate V-Carve' (this will generate - but not safe - the actual engraving g-code)
+    - Click 'Calculate Cleanup' (this will generage the cleanup g-codes)
+    - Click 'Save Cleanup G-Code' (this is the rough cleanup using the endmill)
+    - Click 'Save V Cleanup G-Code' (this is the fine cleanup using the V-bit)
+    - Click 'Close'
+- Click 'File > Save G-Code' (this will finally save the engraving code)
+
+To execute an engraving the following steps seem to work reasonably well:
+
+- Power on CNC
+- Power on HF Spindle driver
+- Home CNC
+- Clamp material to engrave into CNC
+- Mount V-Bit
+- Touch-off V-Bit from top of material using touch-off probe
+- Set suitable X/Y position
+- Load V-Engrave G-Code (the one saved last in the above steps)
+- Refine X/Y position
+- Run G-Code
+- Load V-Bit cleanup G-Code
+- Run G-Code
+- Switch to endmill
+- Load regular cleanup G-Code
+- Run G-Code
+
 ## Vinyl Cutting (Stickers & T-Shirts)
 ![vinyl cutter setup for Stepcraft](stepcraft_vinyl_cut.jpg)
 
